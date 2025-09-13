@@ -60,8 +60,8 @@ def write_version_file():
         # f.write(f"git_version = {repr(sha)}\n")
 
 
-requirements = ["torch", "torchvision"]
-
+#requirements = ["torch", "torchvision"]
+requirements = []
 torch_ver = [int(x) for x in torch.__version__.split(".")[:2]]
 
 
